@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RHYME MINE — dig the words that sound alike</title>
+<style>
+  @font-face {
+    font-family: 'Fredoka';
+    src: url('fonts/Fredoka.ttf') format('truetype');
+    font-weight: 300 700;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: 'Nunito';
+    src: url('fonts/Nunito.ttf') format('truetype');
+    font-weight: 200 1000;
+    font-display: swap;
+  }
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #14161f;
+    display: flex; align-items: center; justify-content: center;
+    overflow: hidden;
+  }
+  canvas { display: block; background: #14161f; }
+  #status {
+    position: absolute; left: -9999px; top: auto;
+    width: 1px; height: 1px; overflow: hidden;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" aria-label="RHYME MINE word game"></canvas>
+<p id="status">RHYME MINE: spell words that rhyme with the seam word. Click letters or type, Enter to submit, click the lantern for a hint.</p>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
